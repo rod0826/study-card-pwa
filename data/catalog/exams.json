@@ -6,9 +6,12 @@
     "semester": 2,
     "kind": "midterm",
     "title": "2학년 2학기 중간",
-    "label": "NEXT MISSION",
-    "status": "current",
-    "subjectIds": ["korean", "science"],
+    "label": "PAST MISSION",
+    "status": "archived",
+    "subjectIds": [
+      "korean",
+      "science"
+    ],
     "indexFile": "data/exams/2026-mid2-sem2-midterm/index.json"
   },
   {
@@ -18,9 +21,15 @@
     "semester": 2,
     "kind": "final",
     "title": "2학년 2학기 기말",
-    "label": "MISSION 02",
-    "status": "upcoming",
-    "subjectIds": ["korean", "english", "math", "science"],
+    "label": "NEXT MISSION",
+    "status": "current",
+    "subjectIds": [
+      "korean",
+      "english",
+      "math",
+      "science",
+      "history"
+    ],
     "indexFile": "data/exams/2026-mid2-sem2-final/index.json"
   },
   {
@@ -32,7 +41,12 @@
     "title": "3학년 1학기 중간",
     "label": "MISSION 03",
     "status": "upcoming",
-    "subjectIds": ["korean", "english", "math", "science"],
+    "subjectIds": [
+      "korean",
+      "english",
+      "math",
+      "science"
+    ],
     "indexFile": "data/exams/2027-mid3-sem1-midterm/index.json"
   },
   {
@@ -44,7 +58,12 @@
     "title": "3학년 1학기 기말",
     "label": "MISSION 04",
     "status": "upcoming",
-    "subjectIds": ["korean", "english", "math", "science"],
+    "subjectIds": [
+      "korean",
+      "english",
+      "math",
+      "science"
+    ],
     "indexFile": "data/exams/2027-mid3-sem1-final/index.json"
   },
   {
@@ -56,7 +75,12 @@
     "title": "3학년 2학기 통합",
     "label": "FINAL MISSION",
     "status": "upcoming",
-    "subjectIds": ["korean", "english", "math", "science"],
+    "subjectIds": [
+      "korean",
+      "english",
+      "math",
+      "science"
+    ],
     "indexFile": "data/exams/2027-mid3-sem2-integrated/index.json"
   },
   {
@@ -68,7 +92,11 @@
     "title": "2학년 1학기 기말",
     "label": "PAST MISSION",
     "status": "archived",
-    "subjectIds": ["history", "technology", "home"],
+    "subjectIds": [
+      "history",
+      "technology",
+      "home"
+    ],
     "indexFile": "data/exams/2026-mid2-sem1-final/index.json"
   }
 ]

@@ -1,1 +1,32 @@
-{"examId":"2026-mid2-sem2-final","subjects":[{"subjectId":"korean","status":"empty","setFiles":[]},{"subjectId":"english","status":"empty","setFiles":[]},{"subjectId":"math","status":"empty","setFiles":[]},{"subjectId":"science","status":"empty","setFiles":[]}]}
+{
+  "examId": "2026-mid2-sem2-final",
+  "subjects": [
+    {
+      "subjectId": "korean",
+      "status": "empty",
+      "setFiles": []
+    },
+    {
+      "subjectId": "english",
+      "status": "empty",
+      "setFiles": []
+    },
+    {
+      "subjectId": "math",
+      "status": "empty",
+      "setFiles": []
+    },
+    {
+      "subjectId": "science",
+      "status": "empty",
+      "setFiles": []
+    },
+    {
+      "subjectId": "history",
+      "status": "reviewed",
+      "setFiles": [
+        "data/exams/2026-mid2-sem2-final/history/core.json"
+      ]
+    }
+  ]
+}
