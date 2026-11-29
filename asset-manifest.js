@@ -1,5 +1,5 @@
 self.JIANSTUDY_ASSET_MANIFEST = {
-  "version": "eee78a13cdc5",
+  "version": "c257ae0aa6cb",
   "assets": [
     "./",
     "./asset-manifest.js",
@@ -17,8 +17,8 @@ self.JIANSTUDY_ASSET_MANIFEST = {
     "./data/exams/2026-mid2-sem1-final/home/core.json",
     "./data/exams/2026-mid2-sem1-final/index.json",
     "./data/exams/2026-mid2-sem1-final/technology/core.json",
-    "./data/exams/2026-mid2-sem2-final/history/core.json",
     "./data/exams/2026-mid2-sem2-final/index.json",
+    "./data/exams/2026-mid2-sem2-final/world-history/core.json",
     "./data/exams/2026-mid2-sem2-midterm/index.json",
     "./data/exams/2026-mid2-sem2-midterm/korean/core.json",
     "./data/exams/2026-mid2-sem2-midterm/science/core.json",

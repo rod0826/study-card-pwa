@@ -22,10 +22,10 @@
       "setFiles": []
     },
     {
-      "subjectId": "history",
+      "subjectId": "world-history",
       "status": "reviewed",
       "setFiles": [
-        "data/exams/2026-mid2-sem2-final/history/core.json"
+        "data/exams/2026-mid2-sem2-final/world-history/core.json"
       ]
     }
   ]
