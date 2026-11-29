@@ -1,5 +1,5 @@
 self.JIANSTUDY_ASSET_MANIFEST = {
-  "version": "c257ae0aa6cb",
+  "version": "a62b62799a02",
   "assets": [
     "./",
     "./asset-manifest.js",

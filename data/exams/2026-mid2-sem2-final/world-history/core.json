@@ -3,13 +3,13 @@
   "id": "world-history-mid2-2-final-2026",
   "examId": "2026-mid2-sem2-final",
   "subjectId": "world-history",
-  "title": "중2 2학기 기말 세계사 · 핵심 50문항",
+  "title": "중2 2학기 기말 세계사 · 핵심 빈칸 50문항",
   "source": "기말고사 1·2차 세계사 교과서 범위",
   "sourceRefs": [
     "world-history-textbook-scope-1",
     "world-history-textbook-scope-2"
   ],
-  "description": "그리스 폴리스부터 제국주의까지 교과서와 복습에서 다룬 사건을 50문항으로 정리했습니다.",
+  "description": "그리스 폴리스부터 제국주의까지, 각 문장의 빈칸에 핵심 키워드 하나를 적는 단답형 50문항입니다.",
   "categories": [
     {
       "id": "ancient-greece",
@@ -61,9 +61,9 @@
     {
       "id": "world-final-2026-001",
       "type": "qa",
-      "front": "기원전 8세기 무렵 등장한 그리스의 폴리스는 어떤 나라였을까?",
-      "answer": "중심 도시와 주변 농촌으로 이루어진 독립적인 소규모 국가였다. 도시에는 높은 곳의 아크로폴리스와 광장인 아고라가 있었다.",
-      "hint": "도시와 그 주변을 함께 떠올려 보세요.",
+      "front": "기원전 8세기 무렵 그리스에서 중심 도시와 주변 농촌으로 이루어진 소규모 도시 국가를 (____)라고 한다.",
+      "answer": "폴리스",
+      "hint": "아크로폴리스와 아고라가 있는 도시 국가예요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 33쪽"
@@ -71,9 +71,9 @@
     {
       "id": "world-final-2026-002",
       "type": "qa",
-      "front": "솔론에서 페리클레스까지, 아테네에서 정치에 참여하는 시민의 범위는 어떻게 넓어졌을까?",
-      "answer": "솔론은 재산에 따라 일부 평민의 참여를 허용했고, 클레이스테네스는 혈통과 재산에 따른 제한을 없애려 했다. 페리클레스는 공직 추첨과 수당으로 가난한 시민도 참여할 수 있게 했다.",
-      "hint": "재산 기준, 도편 추방제, 공직 수당의 순서예요.",
+      "front": "아테네에서 공직자를 추첨하고 수당을 주어 가난한 시민도 정치에 참여할 수 있게 한 사람은 (____)이다.",
+      "answer": "페리클레스",
+      "hint": "솔론과 클레이스테네스 이후에 활동했어요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 34쪽"
@@ -81,9 +81,9 @@
     {
       "id": "world-final-2026-003",
       "type": "qa",
-      "front": "그리스·페르시아 전쟁 뒤 아테네는 어떤 동맹을 이끌었고, 그 목적은 무엇이었을까?",
-      "answer": "델로스 동맹을 이끌었다. 여러 폴리스가 페르시아의 재침입에 대비하기 위해 맺은 동맹이다.",
-      "hint": "페르시아의 침입을 막은 뒤 맺은 동맹이에요.",
+      "front": "그리스·페르시아 전쟁 뒤 여러 폴리스는 페르시아의 재침입에 대비해 아테네 중심의 (____)을 맺었다.",
+      "answer": "델로스 동맹",
+      "hint": "스파르타가 이끈 펠로폰네소스 동맹과 구분해 보세요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 35쪽"
@@ -91,9 +91,9 @@
     {
       "id": "world-final-2026-004",
       "type": "qa",
-      "front": "펠로폰네소스 전쟁에서 맞붙은 두 세력과 전쟁의 결과는 무엇일까?",
-      "answer": "아테네의 델로스 동맹과 스파르타 중심의 펠로폰네소스 동맹이 맞붙었다. 스파르타가 이겼지만 그리스 세계는 약해져 기원전 4세기에 마케도니아에 정복되었다.",
-      "hint": "아테네와 스파르타를 비교해 보세요.",
+      "front": "펠로폰네소스 전쟁에서 아테네를 이긴 폴리스는 (____)이다.",
+      "answer": "스파르타",
+      "hint": "군사 훈련을 중시했던 폴리스예요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 35쪽"
@@ -101,29 +101,39 @@
     {
       "id": "world-final-2026-005",
       "type": "qa",
-      "front": "마케도니아의 알렉산드로스는 동방 원정으로 어디까지 세력을 넓혔을까?",
-      "answer": "기원전 4세기에 이집트와 시리아를 점령하고 아케메네스 왕조 페르시아를 무너뜨린 뒤 인더스강 유역까지 진출했다. 그 결과 지중해와 인도 사이의 교류가 활발해졌다.",
-      "hint": "페르시아보다 더 동쪽에 있는 강을 떠올려 보세요.",
+      "front": "마케도니아의 알렉산드로스는 동방 원정에서 (____)를 멸망시키고 인더스강 유역까지 진출했다.",
+      "answer": "아케메네스 왕조 페르시아",
+      "hint": "그리스·페르시아 전쟁에도 등장한 나라예요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 37쪽"
+      "sourceLocation": "교과서 37쪽",
+      "acceptedAnswers": [
+        "페르시아",
+        "아케메네스 왕조",
+        "아케메네스 페르시아",
+        "페르시아 제국",
+        "아케메네스 제국"
+      ]
     },
     {
       "id": "world-final-2026-006",
       "type": "qa",
-      "front": "알렉산드로스의 원정 뒤 나타난 헬레니즘 문화의 특징은 무엇일까?",
-      "answer": "그리스 문화가 동방에 퍼지며 발전했다. 폴리스 중심의 공동체 의식이 줄고 개인의 자유와 행복을 중시하는 개인주의, 세계 시민주의가 나타났다.",
-      "hint": "폴리스 공동체보다 무엇을 중시했는지 생각해 보세요.",
+      "front": "알렉산드로스의 원정 뒤 발달해 개인의 자유와 행복, 세계 시민주의를 중시했던 문화는 (____) 문화이다.",
+      "answer": "헬레니즘",
+      "hint": "그리스 문화가 동방에 퍼지면서 발달했어요.",
       "categoryId": "ancient-greece",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 38쪽"
+      "sourceLocation": "교과서 38쪽",
+      "acceptedAnswers": [
+        "헬레니즘 문화"
+      ]
     },
     {
       "id": "world-final-2026-007",
       "type": "qa",
-      "front": "로마 공화정에서 평민의 참정권 요구는 어떤 제도로 이어졌을까?",
-      "answer": "전쟁에서 평민의 역할이 커지자 참정권을 요구했다. 그 결과 평민회가 구성되고 평민의 대표인 호민관이 선출되었다.",
-      "hint": "평민의 회의와 대표 이름을 떠올려 보세요.",
+      "front": "로마 공화정에서 평민의 권리를 지키기 위해 선출한 평민의 대표를 (____)이라고 한다.",
+      "answer": "호민관",
+      "hint": "원로원이나 집정관과 달리 평민을 대표했어요.",
       "categoryId": "ancient-rome",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 39쪽"
@@ -131,89 +141,121 @@
     {
       "id": "world-final-2026-008",
       "type": "qa",
-      "front": "포에니 전쟁 이후 로마에서 그라쿠스 형제가 개혁을 추진한 까닭은 무엇일까?",
-      "answer": "로마가 카르타고에 이겨 지중해 일대를 장악한 뒤 귀족은 대농장으로 부유해졌지만 오랫동안 전쟁에 참여한 자영농은 땅을 잃고 몰락했다. 형제는 이 문제를 해결하려 했으나 귀족의 반대로 실패했다.",
-      "hint": "전쟁이 끝난 뒤 누가 땅을 얻고 누가 잃었을까요?",
+      "front": "포에니 전쟁 이후 자영농이 몰락하자 개혁을 추진했지만 귀족의 반대로 실패한 형제는 (____)이다.",
+      "answer": "그라쿠스 형제",
+      "hint": "대토지 소유를 제한하고 빈민을 돕고자 했어요.",
       "categoryId": "ancient-rome",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 39쪽"
+      "sourceLocation": "교과서 39쪽",
+      "acceptedAnswers": [
+        "그라쿠스"
+      ]
     },
     {
       "id": "world-final-2026-009",
       "type": "qa",
-      "front": "카이사르가 암살된 뒤 로마의 제정 시대를 연 인물과 연도는?",
-      "answer": "옥타비아누스가 혼란을 수습하고 기원전 27년에 사실상 황제가 되어 제정 시대를 열었다. 그는 아우구스투스라는 칭호도 받았다.",
-      "hint": "카이사르 다음의 인물이에요.",
+      "front": "카이사르 암살 뒤 혼란을 수습하고 기원전 27년에 로마 제정을 시작한 사람은 (____)이다.",
+      "answer": "옥타비아누스",
+      "hint": "원로원에게서 아우구스투스라는 칭호를 받았어요.",
       "categoryId": "ancient-rome",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 40쪽"
+      "sourceLocation": "교과서 40쪽",
+      "acceptedAnswers": [
+        "아우구스투스"
+      ]
     },
     {
       "id": "world-final-2026-010",
       "type": "qa",
-      "front": "313년 밀라노 칙령으로 크리스트교를 공인한 로마 황제는 누구일까?",
-      "answer": "콘스탄티누스 대제이다. 이 칙령으로 크리스트교는 합법적인 종교가 되었고, 4세기 말에 로마의 국교가 되었다.",
-      "hint": "수도를 콘스탄티노폴리스로 옮긴 황제예요.",
+      "front": "313년 콘스탄티누스 대제가 크리스트교를 합법적인 종교로 인정한 칙령은 (____)이다.",
+      "answer": "밀라노 칙령",
+      "hint": "이탈리아 북부의 도시 이름이 들어가요.",
       "categoryId": "ancient-rome",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 41쪽"
+      "sourceLocation": "교과서 41쪽",
+      "acceptedAnswers": [
+        "밀라노"
+      ]
     },
     {
       "id": "world-final-2026-011",
       "type": "qa",
-      "front": "로마 제국은 언제 어떤 두 제국으로 나뉘었을까?",
-      "answer": "395년에 서로마 제국과 동로마 제국으로 나뉘었다.",
-      "hint": "교과서 로마 제국 지도에 나온 동서 분할선을 떠올려 보세요.",
+      "front": "로마 제국이 서로마와 동로마로 나뉜 해는 (____)이다.",
+      "answer": "395년",
+      "hint": "서로마가 멸망한 476년보다 앞선 4세기 말이에요.",
       "categoryId": "ancient-rome",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 40쪽"
+      "sourceLocation": "교과서 40쪽",
+      "acceptedAnswers": [
+        "395",
+        "서기 395",
+        "서기 395년"
+      ]
     },
     {
       "id": "world-final-2026-012",
       "type": "qa",
-      "front": "서로마 제국과 동로마 제국은 각각 언제 멸망했을까?",
-      "answer": "서로마 제국은 476년 게르만족 출신 용병 대장에게 멸망했다. 동로마가 이어진 비잔티움 제국은 1453년 오스만 제국에 멸망했다.",
-      "hint": "어느 쪽이 약 천 년 더 이어졌을까요?",
+      "front": "서로마 제국이 476년에 멸망한 뒤에도 동로마는 이어졌다. 1453년 비잔티움 제국을 멸망시킨 나라는 (____)이다.",
+      "answer": "오스만 제국",
+      "hint": "콘스탄티노폴리스를 함락한 제국이에요.",
       "categoryId": "medieval-powers",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 80~81쪽, 83쪽"
+      "sourceLocation": "교과서 80~81쪽, 83쪽",
+      "acceptedAnswers": [
+        "오스만",
+        "오스만 튀르크",
+        "오스만 튀르크 제국"
+      ]
     },
     {
       "id": "world-final-2026-013",
       "type": "qa",
-      "front": "카롤루스 대제 이후 프랑크 왕국은 어떻게 나뉘었을까?",
-      "answer": "800년 카롤루스 대제는 교황에게 서로마 황제의 관을 받았다. 대제가 죽은 뒤 서·중·동프랑크로 나뉘어 각각 프랑스·이탈리아·독일의 기원이 되었다. 동프랑크의 오토 1세가 대관한 962년은 신성 로마 제국의 기원이다.",
-      "hint": "서쪽, 가운데, 동쪽 순으로 오늘날의 나라를 떠올려 보세요.",
+      "front": "800년 카롤루스 대제가 서로마 황제의 관을 받았다. 그가 죽은 뒤 프랑크 왕국이 세 나라로 나뉘었는데, 이 중 오토 1세가 962년에 로마 황제의 관을 받은 나라는 (____)이다.",
+      "answer": "동프랑크",
+      "hint": "오늘날 독일의 기원으로 설명하는 왕국이에요.",
       "categoryId": "medieval-powers",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 80쪽, 83쪽, 88쪽"
+      "sourceLocation": "교과서 80쪽, 83쪽, 88쪽",
+      "acceptedAnswers": [
+        "동프랑크 왕국"
+      ]
     },
     {
       "id": "world-final-2026-014",
       "type": "qa",
-      "front": "6세기 전반 비잔티움 제국의 전성기를 이끈 유스티니아누스 황제의 대표 업적은?",
-      "answer": "옛 로마 제국의 영토 일부를 회복하고 로마법을 모아 법전을 편찬했다. 돔과 모자이크로 장식된 성 소피아 대성당도 건설했다.",
-      "hint": "법과 건축에서 대표적인 업적을 떠올려 보세요.",
+      "front": "6세기 전반 비잔티움 제국의 전성기에 로마법을 정리하고 성 소피아 대성당을 세운 황제는 (____)이다.",
+      "answer": "유스티니아누스",
+      "hint": "옛 로마 제국의 영토도 일부 회복했어요.",
       "categoryId": "medieval-powers",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 81~82쪽"
+      "sourceLocation": "교과서 81~82쪽",
+      "acceptedAnswers": [
+        "유스티니아누스 1세",
+        "유스티니아누스 황제",
+        "유스티니아누스 1세 황제"
+      ]
     },
     {
       "id": "world-final-2026-015",
       "type": "qa",
-      "front": "성상 숭배를 둘러싼 동서 교회의 갈등은 1054년에 어떤 결과로 이어졌을까?",
-      "answer": "비잔티움의 레오 3세가 성상 숭배를 금지하자 로마 교회가 반발했다. 갈등이 깊어져 서쪽의 로마 가톨릭교와 동쪽의 그리스 정교로 나뉘었다.",
-      "hint": "서쪽의 로마와 동쪽의 비잔티움으로 나누어 보세요.",
+      "front": "성상 숭배 문제를 둘러싼 갈등이 깊어져 1054년 서쪽은 로마 가톨릭교, 동쪽은 (____)로 나뉘었다.",
+      "answer": "그리스 정교",
+      "hint": "비잔티움 제국과 관련된 교회예요.",
       "categoryId": "medieval-powers",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 82쪽"
+      "sourceLocation": "교과서 82쪽",
+      "acceptedAnswers": [
+        "동방 정교",
+        "동방 정교회",
+        "그리스 정교회"
+      ]
     },
     {
       "id": "world-final-2026-016",
       "type": "qa",
-      "front": "중세 서유럽 봉건 사회의 주종 관계와 장원제는 어떻게 연결될까?",
-      "answer": "주군은 충성을 맹세한 봉신에게 봉토를 주었다. 봉신은 그 땅을 장원으로 다스렸고, 농노는 영주의 땅을 경작하고 세금을 냈다.",
-      "hint": "봉토를 받은 사람과 땅을 경작한 사람을 구분해 보세요.",
+      "front": "중세 서유럽에서 봉신이 주군에게 받은 땅을 영주로서 다스린 자급자족 농촌 공동체를 (____)이라고 한다.",
+      "answer": "장원",
+      "hint": "이곳에서 농노는 영주의 땅을 경작하고 세금을 냈어요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 87쪽"
@@ -221,19 +263,22 @@
     {
       "id": "world-final-2026-017",
       "type": "qa",
-      "front": "1077년 카노사의 굴욕은 무엇을 두고 벌어진 사건일까?",
-      "answer": "교황 그레고리우스 7세와 신성 로마 제국 황제 하인리히 4세가 성직자 임명권을 두고 대립했다. 교황에게 파문당한 황제는 카노사에서 용서를 구했다.",
-      "hint": "누가 성직자를 임명할 수 있는지를 두고 다퉜어요.",
+      "front": "성직자 임명권을 두고 대립하다 파문된 하인리히 4세가 1077년 교황에게 용서를 구한 사건은 (____)이다.",
+      "answer": "카노사의 굴욕",
+      "hint": "황제가 교황을 찾아간 성의 이름이 들어가요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 88쪽"
+      "sourceLocation": "교과서 88쪽",
+      "acceptedAnswers": [
+        "카노사 굴욕"
+      ]
     },
     {
       "id": "world-final-2026-018",
       "type": "qa",
-      "front": "1096년 십자군 전쟁은 무엇을 되찾으려 시작됐을까?",
-      "answer": "셀주크 튀르크가 크리스트교 성지 예루살렘을 점령하고 비잔티움을 위협하자 비잔티움 황제가 도움을 요청했다. 로마 교황이 예루살렘을 되찾자고 호소하며 전쟁이 시작되었다.",
-      "hint": "셀주크 튀르크가 점령한 성지의 이름이에요.",
+      "front": "1096년 로마 교황의 호소로 시작된 십자군 전쟁은 크리스트교의 성지 (____)을 되찾으려는 전쟁이었다.",
+      "answer": "예루살렘",
+      "hint": "셀주크 튀르크가 점령한 성지예요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
       "sourceLocation": "교과서 90쪽"
@@ -241,49 +286,63 @@
     {
       "id": "world-final-2026-019",
       "type": "qa",
-      "front": "십자군 전쟁의 실패는 서유럽의 교황·국왕·도시에 어떤 영향을 주었을까?",
-      "answer": "교황의 권위와 제후·기사의 세력이 약해졌고, 국왕의 권한은 상대적으로 강해졌다. 전쟁을 거치며 동방 교역이 활발해지고 도시가 성장했다.",
-      "hint": "왕과 교황의 힘이 어떻게 달라졌는지, 무역은 어떻게 됐는지 생각해 보세요.",
+      "front": "십자군 전쟁의 실패 뒤 교황의 권위와 제후·기사의 세력이 약해졌다. 상대적으로 권한이 강해진 사람은 (____)이다.",
+      "answer": "국왕",
+      "hint": "나중에 관료와 군대를 정비하고 중앙 집권을 강화했어요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 91쪽"
+      "sourceLocation": "교과서 91쪽",
+      "acceptedAnswers": [
+        "왕"
+      ]
     },
     {
       "id": "world-final-2026-020",
       "type": "qa",
-      "front": "14세기 중엽 흑사병의 유행은 장원제에 어떤 영향을 주었을까?",
-      "answer": "인구가 줄어 노동력이 부족해지자 영주가 농민의 처우를 개선했다. 농노 신분에서 벗어난 사람과 자영 농민이 늘면서 장원제가 점차 해체되었다.",
-      "hint": "일할 사람이 줄면 영주는 농민을 어떻게 대했을까요?",
+      "front": "흑사병 유행 뒤 농노 신분에서 벗어난 사람과 자영 농민이 늘어나면서 중세 유럽의 (____)가 점차 해체되었다.",
+      "answer": "장원제",
+      "hint": "영주가 농노의 노동과 세금에 의존하던 제도예요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 92쪽"
+      "sourceLocation": "교과서 92쪽",
+      "acceptedAnswers": [
+        "장원 제도",
+        "장원"
+      ]
     },
     {
       "id": "world-final-2026-021",
       "type": "qa",
-      "front": "14세기 중엽 시작된 백년 전쟁의 승자는 누구이며, 영국의 장미 전쟁은 어떤 결과를 낳았을까?",
-      "answer": "잔 다르크가 활약한 프랑스가 백년 전쟁에서 승리해 왕권을 강화했다. 이후 영국에서는 왕위 계승을 둘러싼 장미 전쟁으로 봉건 귀족이 몰락하고 왕권이 강해졌다.",
-      "hint": "프랑스의 대외 전쟁과 영국의 왕위 계승 전쟁을 구분해 보세요.",
+      "front": "14세기 중엽 시작되었고 잔 다르크가 활약한 프랑스가 영국을 이긴 전쟁은 (____)이다.",
+      "answer": "백년 전쟁",
+      "hint": "영국에서 뒤에 일어난 장미 전쟁과 구분해 보세요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 92쪽"
+      "sourceLocation": "교과서 92쪽",
+      "acceptedAnswers": [
+        "100년 전쟁"
+      ]
     },
     {
       "id": "world-final-2026-022",
       "type": "qa",
-      "front": "14세기부터 르네상스가 이탈리아에서 먼저 시작된 까닭은 무엇일까?",
-      "answer": "지중해 무역으로 번성했고 고대 그리스·로마의 유산이 풍부했다. 이후 비잔티움 제국이 멸망하면서 이주한 학자들 덕분에 고전 연구가 더욱 활발해졌다.",
-      "hint": "무역으로 쌓은 부와 고대 문화의 유산을 떠올려 보세요.",
+      "front": "14세기부터 이탈리아에서 고대 그리스·로마 문화를 되살려 인간 중심 문화를 만들려 한 운동은 (____)이다.",
+      "answer": "르네상스",
+      "hint": "지중해 무역으로 쌓은 부와 고대 문화 유산이 배경이었어요.",
       "categoryId": "medieval-europe",
       "sourceRef": "world-history-textbook-scope-1",
-      "sourceLocation": "교과서 82쪽, 93쪽"
+      "sourceLocation": "교과서 82쪽, 93쪽",
+      "acceptedAnswers": [
+        "문예 부흥",
+        "문예 부흥 운동"
+      ]
     },
     {
       "id": "world-final-2026-023",
       "type": "qa",
-      "front": "포르투갈과 에스파냐 등 유럽인이 아시아로 가는 새 항로를 찾은 까닭은?",
-      "answer": "이탈리아와 이슬람 상인이 거래를 주도해 향신료와 비단 가격이 비쌌다. 유럽인은 아시아, 특히 인도와 직접 교역할 항로를 찾으려 했다.",
-      "hint": "향신료를 누구에게서 사야 했는지 떠올려 보세요.",
+      "front": "십자군 전쟁 이후 향신료와 비단이 비싸게 거래되자, 유럽인은 아시아와 직접 무역할 항로를 찾았다. 특히 가고 싶었던 나라는 (____)였다.",
+      "answer": "인도",
+      "hint": "바스쿠 다 가마가 희망봉을 돌아 도착한 곳이에요.",
       "categoryId": "oceanic-expansion",
       "sourceRef": "world-history-textbook-scope-2",
       "sourceLocation": "교과서 130~131쪽"
@@ -291,29 +350,39 @@
     {
       "id": "world-final-2026-024",
       "type": "qa",
-      "front": "콜럼버스, 바스쿠 다 가마, 마젤란의 함대는 각각 어떤 항로로 무엇을 이루었을까?",
-      "answer": "콜럼버스는 에스파냐의 지원으로 대서양을 건너 서인도 제도에 도착했다. 포르투갈의 바스쿠 다 가마는 희망봉을 돌아 인도에 도착했다. 마젤란의 함대는 아메리카 남쪽과 필리핀을 거쳐 최초로 세계 일주를 마쳤다.",
-      "hint": "서인도 제도, 희망봉, 세계 일주를 한 사람씩 연결해 보세요.",
+      "front": "콜럼버스는 서인도 제도에 도착했다. 포르투갈의 항해자 (____)는 희망봉을 돌아 인도로 가는 항로를 개척했다.",
+      "answer": "바스쿠 다 가마",
+      "hint": "콜럼버스나 세계 일주를 시작한 마젤란과 구분해 보세요.",
       "categoryId": "oceanic-expansion",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 131쪽"
+      "sourceLocation": "교과서 131쪽",
+      "acceptedAnswers": [
+        "다 가마",
+        "바스코 다 가마",
+        "바스코 데 가마",
+        "바스쿠 드 가마"
+      ]
     },
     {
       "id": "world-final-2026-025",
       "type": "qa",
-      "front": "신항로 개척 뒤 대서양 삼각 무역은 세 대륙을 어떻게 연결했을까?",
-      "answer": "유럽의 무기·면직물이 아프리카로, 아프리카에서 노예로 끌려간 사람들이 아메리카로, 아메리카에서 생산한 담배·사탕수수가 유럽으로 이동했다.",
-      "hint": "유럽에서 시작해 아프리카, 아메리카, 유럽의 순서예요.",
+      "front": "유럽의 무기와 면직물, 아프리카에서 노예로 끌려간 사람들, 아메리카의 사탕수수와 담배가 세 대륙 사이를 이동한 교역은 (____)이다.",
+      "answer": "삼각 무역",
+      "hint": "유럽 → 아프리카 → 아메리카 → 유럽의 경로예요.",
       "categoryId": "oceanic-expansion",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 132~133쪽"
+      "sourceLocation": "교과서 132~133쪽",
+      "acceptedAnswers": [
+        "대서양 삼각 무역",
+        "삼각 교역"
+      ]
     },
     {
       "id": "world-final-2026-026",
       "type": "qa",
-      "front": "아메리카의 금·은 유입은 유럽의 경제를 어떻게 바꾸었을까?",
-      "answer": "금과 은이 많이 들어오자 물가가 크게 올랐다(가격 혁명). 도시의 상공업과 금융업이 발달하면서 자본주의가 성장할 바탕이 마련되었다(상업 혁명).",
-      "hint": "금·은 유입 이후 물가와 금융업의 변화를 떠올려 보세요.",
+      "front": "신항로 개척 뒤 아메리카의 금과 은이 유럽으로 많이 들어와 물가가 크게 오른 현상은 (____)이다.",
+      "answer": "가격 혁명",
+      "hint": "물가의 변화에 붙은 이름이에요.",
       "categoryId": "oceanic-expansion",
       "sourceRef": "world-history-textbook-scope-2",
       "sourceLocation": "교과서 133쪽"
@@ -321,9 +390,9 @@
     {
       "id": "world-final-2026-027",
       "type": "qa",
-      "front": "루터는 95개조 반박문에서 무엇을 비판하고 무엇을 강조했을까?",
-      "answer": "교황의 면벌부 판매를 비판하고, 인간은 오직 신앙으로 구원받을 수 있다고 주장했다.",
-      "hint": "교황이 판매하던 것을 떠올려 보세요.",
+      "front": "루터는 95개조 반박문에서 교황의 (____) 판매를 비판하고, 구원은 오직 신앙으로 이루어진다고 주장했다.",
+      "answer": "면벌부",
+      "hint": "교과서에서 벌을 면한다는 뜻으로 쓰인 말이에요.",
       "categoryId": "reformation",
       "sourceRef": "world-history-textbook-scope-2",
       "sourceLocation": "교과서 135쪽"
@@ -331,49 +400,64 @@
     {
       "id": "world-final-2026-028",
       "type": "qa",
-      "front": "1555년 아우크스부르크 화의에서 무엇이 인정되었을까?",
-      "answer": "독일 지역에서 루터파가 공식적으로 인정되었다.",
-      "hint": "독일에서 95개조 반박문을 발표한 인물의 종파예요.",
+      "front": "1555년 독일 지역에서 루터파를 공식적으로 인정한 합의는 (____)이다.",
+      "answer": "아우크스부르크 화의",
+      "hint": "1648년 베스트팔렌 조약보다 앞선 합의예요.",
       "categoryId": "reformation",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 135쪽"
+      "sourceLocation": "교과서 135쪽",
+      "acceptedAnswers": [
+        "아우크스부르크 종교 화의",
+        "아우크스부르크 화약",
+        "아우크스부르크 종교 화약"
+      ]
     },
     {
       "id": "world-final-2026-029",
       "type": "qa",
-      "front": "스위스 제네바에서 종교 개혁을 한 칼뱅의 예정설은 어떤 주장일까?",
-      "answer": "인간의 구원은 신에 의해 미리 정해져 있다는 주장이다.",
-      "hint": "누가 구원받을지가 언제 정해진다고 보았을까요?",
+      "front": "스위스 제네바의 칼뱅이 인간의 구원은 신이 미리 정해 두었다고 주장한 것은 (____)이다.",
+      "answer": "예정설",
+      "hint": "구원을 나중에 얻는다고 보았을지 생각해 보세요.",
       "categoryId": "reformation",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 135쪽"
+      "sourceLocation": "교과서 135쪽",
+      "acceptedAnswers": [
+        "구원 예정설"
+      ]
     },
     {
       "id": "world-final-2026-030",
       "type": "qa",
-      "front": "1648년 베스트팔렌 조약은 어떤 전쟁을 끝냈고 무엇을 승인했을까?",
-      "answer": "30년 전쟁을 끝냈다. 제후는 가톨릭·루터파·칼뱅파 중 하나를 선택할 수 있게 되었고, 스위스와 네덜란드의 독립이 승인되었다.",
-      "hint": "독일에서 시작해 국제 전쟁으로 확대됐어요.",
+      "front": "30년 전쟁을 끝내고 스위스와 네덜란드의 독립을 승인한 1648년 조약은 (____)이다.",
+      "answer": "베스트팔렌 조약",
+      "hint": "가톨릭·루터파·칼뱅파 중 종파를 선택할 수 있게 됐어요.",
       "categoryId": "reformation",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 135쪽, 137쪽"
+      "sourceLocation": "교과서 135쪽, 137쪽",
+      "acceptedAnswers": [
+        "베스트팔렌 화약",
+        "베스트팔렌 평화 조약"
+      ]
     },
     {
       "id": "world-final-2026-031",
       "type": "qa",
-      "front": "재정·군사 국가가 중상주의 정책을 편 목적은 무엇일까?",
-      "answer": "상비군을 유지할 재정을 마련하려고 국내 산업을 보호하고 수출을 장려하며 수입을 억제했다. 동인도 회사와 식민지를 통해 해외 시장도 확보하려 했다.",
-      "hint": "큰 군대를 운영할 돈을 어떻게 마련했을까요?",
+      "front": "재정·군사 국가에서 상비군 운영에 필요한 재정을 확보하려고 수출을 장려하고 수입을 억제한 정책은 (____)이다.",
+      "answer": "중상주의",
+      "hint": "국내 산업을 보호하고 해외 시장을 확보하려 했어요.",
       "categoryId": "reformation",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 136~137쪽"
+      "sourceLocation": "교과서 136~137쪽",
+      "acceptedAnswers": [
+        "중상주의 정책"
+      ]
     },
     {
       "id": "world-final-2026-032",
       "type": "qa",
-      "front": "영국 청교도 혁명(1642~1649년)에서 누가 이겨 어떤 정치 체제를 세웠을까?",
-      "answer": "크롬웰이 이끈 의회파가 왕당파를 이겼다. 찰스 1세를 처형하고 공화정을 세웠다.",
-      "hint": "내전의 양쪽은 의회파와 왕당파였어요.",
+      "front": "1642~1649년 영국에서 크롬웰의 의회파가 이겨 찰스 1세를 처형하고 공화정을 세운 사건은 (____)이다.",
+      "answer": "청교도 혁명",
+      "hint": "1688년 명예혁명보다 앞선 사건이에요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
       "sourceLocation": "교과서 138쪽"
@@ -381,9 +465,9 @@
     {
       "id": "world-final-2026-033",
       "type": "qa",
-      "front": "1688년 영국에서 일어난 명예혁명은 어떻게 입헌 군주제의 토대를 마련했을까?",
-      "answer": "의회가 제임스 2세를 폐위하고 메리와 윌리엄을 공동 왕으로 추대했다. 이듬해 두 왕이 권리 장전을 승인해 의회의 권리를 인정하고 왕권을 제한했다.",
-      "hint": "새로 왕이 된 두 사람이 이듬해 승인한 문서를 떠올려 보세요.",
+      "front": "1688년 영국 의회가 제임스 2세를 폐위하고 메리와 윌리엄을 공동 왕으로 추대한 사건은 (____)이다.",
+      "answer": "명예혁명",
+      "hint": "이듬해 두 왕이 권리 장전을 승인했어요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
       "sourceLocation": "교과서 138쪽"
@@ -391,172 +475,236 @@
     {
       "id": "world-final-2026-034",
       "type": "qa",
-      "front": "로크의 사회 계약설에 따르면 정부가 시민의 기본권을 보장하지 않으면 어떻게 해야 할까?",
-      "answer": "정부는 시민의 생명·자유·재산을 지켜야 한다. 정부가 이 권리를 보장하지 않으면 물러나야 한다는 생각은 미국 혁명과 프랑스 혁명에 영향을 주었다.",
-      "hint": "교과서에서 로크가 말한 기본권 세 가지를 떠올려 보세요.",
+      "front": "로크가 사회가 사람들 사이의 계약으로 만들어졌으며, 정부는 생명·자유·재산을 보호해야 한다고 본 주장은 (____)이다.",
+      "answer": "사회 계약설",
+      "hint": "미국 혁명과 프랑스 혁명에 영향을 준 생각이에요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 139쪽"
+      "sourceLocation": "교과서 139쪽",
+      "acceptedAnswers": [
+        "사회 계약론"
+      ]
     },
     {
       "id": "world-final-2026-035",
       "type": "qa",
-      "front": "1773년 보스턴 차 사건에서 식민지 주민들은 어떻게 영국에 항의했을까?",
-      "answer": "대표권 없이 세금을 부과하는 데 반발해 보스턴항에 정박한 동인도 회사의 배에 올라 차를 바다에 던졌다. 영국은 보스턴항을 봉쇄했다.",
-      "hint": "사건 이름에 나오는 물건을 어디에 던졌을까요?",
+      "front": "1773년 영국의 세금에 항의한 식민지 주민들이 보스턴항에서 동인도 회사의 차를 바다에 던진 사건은 (____)이다.",
+      "answer": "보스턴 차 사건",
+      "hint": "항구 이름과 사람들이 던진 물건을 합쳐 보세요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 145쪽"
+      "sourceLocation": "교과서 145쪽",
+      "acceptedAnswers": [
+        "보스턴 차 투척 사건",
+        "보스턴 티 파티"
+      ]
     },
     {
       "id": "world-final-2026-036",
       "type": "qa",
-      "front": "1776년 북아메리카 13개 식민지가 발표한 문서는 무엇일까?",
-      "answer": "미국 독립 선언문이다. 식민지 대표들은 조지 워싱턴을 총사령관으로 임명하고 영국으로부터의 독립을 선언했다.",
-      "hint": "전쟁에서 이긴 뒤 맺은 조약에 앞서 발표한 문서예요.",
+      "front": "1776년 북아메리카의 13개 식민지가 영국으로부터 독립한다는 뜻을 담아 발표한 문서는 (____)이다.",
+      "answer": "독립 선언문",
+      "hint": "1783년 독립을 승인한 파리 조약과 구분해 보세요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 145~146쪽"
+      "sourceLocation": "교과서 145~146쪽",
+      "acceptedAnswers": [
+        "미국 독립 선언문",
+        "독립 선언",
+        "미국 독립 선언"
+      ]
     },
     {
       "id": "world-final-2026-037",
       "type": "qa",
-      "front": "미국의 독립 전쟁은 어느 전투의 승리와 어떤 조약으로 마무리되었을까?",
-      "answer": "식민지군이 요크타운 전투(1781년)에서 승리했고, 영국은 파리 조약(1783년)으로 식민지의 독립을 인정했다.",
-      "hint": "지도에서는 전투가 1781년, 독립 승인이 1783년이에요.",
+      "front": "미국 독립 전쟁에서 식민지군은 1781년 (____)에서 승리했다. 이후 1783년 파리 조약으로 독립을 승인받았다.",
+      "answer": "요크타운 전투",
+      "hint": "교과서의 미국 혁명 지도에 표시된 전투예요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 145~146쪽"
+      "sourceLocation": "교과서 145~146쪽",
+      "acceptedAnswers": [
+        "요크타운"
+      ]
     },
     {
       "id": "world-final-2026-038",
       "type": "qa",
-      "front": "독립 뒤 미국 헌법은 국가 권력을 어떻게 나누었을까?",
-      "answer": "삼권 분립을 규정해 국가 권력을 입법·행정·사법으로 나누었다. 주권이 국민에게 있음을 밝혔고 미국은 민주 공화국이 되었다.",
-      "hint": "법을 만드는 일, 집행하는 일, 재판하는 일을 구분해 보세요.",
+      "front": "독립 뒤 미국 헌법에서 국가의 권력을 입법·행정·사법으로 나누는 원칙은 (____)이다.",
+      "answer": "삼권 분립",
+      "hint": "국가 권력을 세 갈래로 나눠 서로 견제하게 해요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 146쪽"
+      "sourceLocation": "교과서 146쪽",
+      "acceptedAnswers": [
+        "3권 분립"
+      ]
     },
     {
       "id": "world-final-2026-039",
       "type": "qa",
-      "front": "1789년 프랑스 혁명의 주요 사건을 순서대로 말해 볼까?",
-      "answer": "삼부회 소집(5월) → 제3 신분의 국민 의회와 테니스코트의 서약(6월) → 바스티유 감옥 습격(7월) → 인권 선언 발표(8월)이다.",
-      "hint": "삼부회에서 시작해 시민이 습격한 감옥과 그 뒤 발표한 선언을 떠올려 보세요.",
+      "front": "1789년 프랑스 혁명에서 7월 바스티유 감옥 습격 이후, 8월 국민 의회가 인간의 자유와 평등을 담아 발표한 문서는 (____)이다.",
+      "answer": "인권 선언",
+      "hint": "정식 제목에 인간과 시민의 권리가 들어가요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 147~148쪽"
+      "sourceLocation": "교과서 147~148쪽",
+      "acceptedAnswers": [
+        "인간과 시민의 권리 선언",
+        "프랑스 인권 선언",
+        "인간과 시민의 권리에 관한 선언"
+      ]
     },
     {
       "id": "world-final-2026-040",
       "type": "qa",
-      "front": "나폴레옹이 대륙 봉쇄령을 내린 목적은 무엇이며, 왜 러시아 원정에 나섰을까?",
-      "answer": "유럽 대륙 국가들이 영국과 교역하지 못하게 해 영국을 굴복시키려 했다. 러시아가 봉쇄령을 어기고 영국과 교역하자 원정에 나섰으나 실패했다.",
-      "hint": "봉쇄하려 한 나라와 봉쇄를 어긴 나라는 달라요.",
+      "front": "나폴레옹이 영국을 굴복시키려고 유럽 대륙의 나라들이 영국과 교역하지 못하게 내린 명령은 (____)이다.",
+      "answer": "대륙 봉쇄령",
+      "hint": "러시아가 명령을 어기고 영국과 교역했어요.",
       "categoryId": "atlantic-revolutions",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 149쪽"
+      "sourceLocation": "교과서 149쪽",
+      "acceptedAnswers": [
+        "대륙 봉쇄",
+        "대륙 봉쇄 정책"
+      ]
     },
     {
       "id": "world-final-2026-041",
       "type": "qa",
-      "front": "프랑스의 7월 혁명(1830년)과 2월 혁명(1848년)은 각각 어떤 체제를 세웠을까?",
-      "answer": "7월 혁명은 샤를 10세를 몰아내고 루이 필리프를 왕으로 추대해 입헌 군주제를 세웠다. 2월 혁명은 선거권 확대 요구에서 시작되어 공화정을 세웠고 빈 체제도 무너졌다.",
-      "hint": "두 혁명 뒤에 왕이 있었는지를 기준으로 구분해 보세요.",
+      "front": "프랑스의 1830년 7월 혁명은 입헌 군주제를, 1848년 2월 혁명은 왕이 없는 (____)을 수립했다.",
+      "answer": "공화정",
+      "hint": "2월 혁명 뒤에는 왕정이 끝났어요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 150~151쪽"
+      "sourceLocation": "교과서 150~151쪽",
+      "acceptedAnswers": [
+        "공화제",
+        "공화국"
+      ]
     },
     {
       "id": "world-final-2026-042",
       "type": "qa",
-      "front": "영국에서 노동자들이 인민헌장(1838년)을 내고 벌인 차티스트 운동의 목적은?",
-      "answer": "노동자의 선거권을 확대하려는 운동이다. 1832년 1차 선거법 개정으로 도시 중산층은 선거권을 얻었지만 노동자는 여전히 제외되어 있었다.",
-      "hint": "중산층에게는 생겼지만 노동자에게는 없던 권리예요.",
+      "front": "1838년 인민헌장을 발표한 영국 노동자들이 선거권 확대를 요구하며 벌인 운동은 (____)이다.",
+      "answer": "차티스트 운동",
+      "hint": "노동자의 선거권을 요구한 운동이에요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 151쪽"
+      "sourceLocation": "교과서 151쪽",
+      "acceptedAnswers": [
+        "차티스트",
+        "헌장 운동"
+      ]
     },
     {
       "id": "world-final-2026-043",
       "type": "qa",
-      "front": "이탈리아 통일은 어느 나라가 이끌었으며, 언제 완성되었을까?",
-      "answer": "사르데냐 왕국이 중심이었다. 카부르는 북부와 중부, 가리발디는 남부 통합에 기여했다. 1861년 이탈리아 왕국이 세워졌고, 베네치아와 로마 교황령을 합쳐 1870년 통일을 완성했다.",
-      "hint": "카부르·가리발디, 왕국 수립과 통일 완성을 구분해 보세요.",
+      "front": "카부르의 (____)은 이탈리아 통일을 이끌었다. 이탈리아 왕국은 1861년에 세워지고 1870년에 통일을 완성했다.",
+      "answer": "사르데냐 왕국",
+      "hint": "교과서에서 카부르가 재상으로 있던 왕국을 찾아보세요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 152쪽"
+      "sourceLocation": "교과서 152쪽",
+      "acceptedAnswers": [
+        "사르데냐",
+        "사르디냐 왕국",
+        "사르디냐"
+      ]
     },
     {
       "id": "world-final-2026-044",
       "type": "qa",
-      "front": "비스마르크의 철혈 정책은 어떻게 독일 통일로 이어졌을까?",
-      "answer": "프로이센의 비스마르크는 철혈 정책으로 군사력을 키웠다. 프로이센은 오스트리아와 프랑스를 차례로 이기고 남독일을 통합해 1871년 독일 제국을 세웠다.",
-      "hint": "통일을 이끈 나라와 맞붙은 두 나라를 떠올려 보세요.",
+      "front": "프로이센의 비스마르크가 군사력을 키워 1871년 독일 제국 수립의 기반을 마련한 정책은 (____)이다.",
+      "answer": "철혈 정책",
+      "hint": "철은 무기를, 피는 전쟁을 가리켜요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 152쪽"
+      "sourceLocation": "교과서 152쪽",
+      "acceptedAnswers": [
+        "철혈"
+      ]
     },
     {
       "id": "world-final-2026-045",
       "type": "qa",
-      "front": "1861년 미국 남북 전쟁의 발발 원인과 결과는 무엇일까?",
-      "answer": "노예제 확대에 반대하는 링컨이 대통령이 되자 남부의 여러 주가 연방을 탈퇴해 전쟁이 시작되었다. 링컨이 노예 해방을 선언했고, 전쟁은 북부의 승리로 끝났다.",
-      "hint": "노예제 확대를 두고 갈라진 뒤 어느 쪽이 승리했을까요?",
+      "front": "노예제 확대에 반대한 링컨이 당선된 뒤 남부 여러 주가 연방을 탈퇴해 1861년에 일어난 전쟁은 (____)이다.",
+      "answer": "남북 전쟁",
+      "hint": "전쟁은 북부의 승리로 끝났어요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 153쪽"
+      "sourceLocation": "교과서 153쪽",
+      "acceptedAnswers": [
+        "미국 남북 전쟁"
+      ]
     },
     {
       "id": "world-final-2026-046",
       "type": "qa",
-      "front": "라틴 아메리카 독립 운동에서 아이티와 볼리바르는 각각 어떤 역할을 했을까?",
-      "answer": "아이티는 노예로 살던 흑인들이 봉기해 1804년 라틴 아메리카 최초의 독립국을 세웠다. 볼리바르는 베네수엘라·콜롬비아·볼리비아 등의 독립을 이끌었다.",
-      "hint": "최초 독립국과 북부 지역에서 활약한 인물을 구분해 보세요.",
+      "front": "아이티는 1804년 라틴 아메리카 최초의 독립국이 되었다. 이후 베네수엘라·콜롬비아·볼리비아 등의 독립을 이끈 인물은 (____)이다.",
+      "answer": "볼리바르",
+      "hint": "볼리비아라는 나라 이름이 이 인물과 관련돼요.",
       "categoryId": "nation-states",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 154쪽"
+      "sourceLocation": "교과서 154쪽",
+      "acceptedAnswers": [
+        "시몬 볼리바르",
+        "시몬 데 볼리바르"
+      ]
     },
     {
       "id": "world-final-2026-047",
       "type": "qa",
-      "front": "18세기 후반 영국의 산업 혁명에서 와트가 개량한 증기 기관은 어떤 변화를 가져왔을까?",
-      "answer": "증기 기관을 동력으로 쓰면서 면직물 생산이 가내 수공업에서 공장제 기계 공업으로 바뀌었다. 증기 기관은 이후 기관차와 증기선에도 쓰였다.",
-      "hint": "증기 기관으로 공장과 교통에서 무엇이 달라졌을까요?",
+      "front": "18세기 후반 영국에서 제임스 와트가 개량해 면직물 공장의 기계를 움직이는 데 쓰인 동력 장치는 (____)이다.",
+      "answer": "증기 기관",
+      "hint": "끓는 물에서 나오는 증기의 힘을 이용해요.",
       "categoryId": "industrial-imperial",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 157~158쪽"
+      "sourceLocation": "교과서 157~158쪽",
+      "acceptedAnswers": [
+        "증기 엔진"
+      ]
     },
     {
       "id": "world-final-2026-048",
       "type": "qa",
-      "front": "영국의 러다이트 운동은 노동자들이 무엇을 한 운동일까?",
-      "answer": "일부 노동자들이 기계가 자신들의 일자리를 빼앗는다고 여겨 기계를 파괴한 운동이다.",
-      "hint": "노동자들은 일자리를 빼앗은 원인을 무엇이라고 보았을까요?",
+      "front": "산업 혁명 시기 영국 노동자들이 일자리를 빼앗긴다고 생각해 기계를 부순 운동은 (____)이다.",
+      "answer": "러다이트 운동",
+      "hint": "선거권을 요구한 차티스트 운동과는 목적이 달라요.",
       "categoryId": "industrial-imperial",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 160쪽"
+      "sourceLocation": "교과서 160쪽",
+      "acceptedAnswers": [
+        "러다이트",
+        "기계 파괴 운동"
+      ]
     },
     {
       "id": "world-final-2026-049",
       "type": "qa",
-      "front": "19세기 후반 산업화한 열강이 제국주의 정책을 추진한 경제적 목적은 무엇일까?",
-      "answer": "값싼 원료를 공급받을 곳과 상품을 팔 새 시장을 확보하려 했다. 이를 위해 군사력과 경제력을 앞세워 아시아와 아프리카의 여러 지역을 식민지로 삼았다.",
-      "hint": "공장에 들어오는 것과 공장에서 나온 것을 함께 떠올려 보세요.",
+      "front": "19세기 후반 산업화한 열강이 원료 공급지와 상품 시장을 확보하려고 아시아와 아프리카의 여러 지역을 식민지로 삼은 정책은 (____)이다.",
+      "answer": "제국주의",
+      "hint": "열강이 군사력과 경제력을 앞세운 대외 팽창 정책이에요.",
       "categoryId": "industrial-imperial",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 161쪽"
+      "sourceLocation": "교과서 161쪽",
+      "acceptedAnswers": [
+        "제국주의 정책"
+      ]
     },
     {
       "id": "world-final-2026-050",
       "type": "qa",
-      "front": "1898년 파쇼다 사건에서 영국과 프랑스의 어떤 정책이 충돌했을까?",
-      "answer": "영국이 케이프타운과 카이로를 남북으로 잇는 종단 정책을, 프랑스가 알제리와 마다가스카르섬을 동서로 잇는 횡단 정책을 추진하다가 수단의 파쇼다에서 충돌했다.",
-      "hint": "영국은 남북, 프랑스는 동서 방향이에요.",
+      "front": "아프리카에서 영국의 종단 정책과 프랑스의 횡단 정책이 충돌한 1898년 사건은 (____)이다.",
+      "answer": "파쇼다 사건",
+      "hint": "두 나라가 충돌한 수단의 지명에서 이름을 따왔어요.",
       "categoryId": "industrial-imperial",
       "sourceRef": "world-history-textbook-scope-2",
-      "sourceLocation": "교과서 162쪽"
+      "sourceLocation": "교과서 162쪽",
+      "acceptedAnswers": [
+        "파쇼다",
+        "파쇼다 충돌"
+      ]
     }
   ]
 }
