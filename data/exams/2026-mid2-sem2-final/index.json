@@ -27,6 +27,20 @@
       "setFiles": [
         "data/exams/2026-mid2-sem2-final/world-history/core.json"
       ]
+    },
+    {
+      "subjectId": "technology",
+      "status": "reviewed",
+      "setFiles": [
+        "data/exams/2026-mid2-sem2-final/technology/core.json"
+      ]
+    },
+    {
+      "subjectId": "home",
+      "status": "reviewed",
+      "setFiles": [
+        "data/exams/2026-mid2-sem2-final/home/core.json"
+      ]
     }
   ]
 }

@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 2,
+  "id": "technology-mid2-2-final-2026",
+  "examId": "2026-mid2-sem2-final",
+  "subjectId": "technology",
+  "title": "중2 2학기 기말 기술 · 기본 빈칸 50문항",
+  "source": "기술 폴더의 기술 기말고사 교과서 사진",
+  "sourceRefs": [
+    "technology-final-textbook"
+  ],
+  "description": "기술 기말고사 범위에서 꼭 외울 기본 개념을 한 문항에 한 가지씩 묻는 빈칸 카드입니다.",
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "전기·전자 부품과 회로",
+      "order": 10
+    },
+    {
+      "id": "mechanics",
+      "name": "기계요소와 동력 전달",
+      "order": 20
+    },
+    {
+      "id": "robotics",
+      "name": "로봇과 제어",
+      "order": 30
+    },
+    {
+      "id": "life-technology",
+      "name": "생명 기술의 이해와 발달",
+      "order": 40
+    },
+    {
+      "id": "medical",
+      "name": "생명 기술의 의료 활용",
+      "order": 50
+    }
+  ],
+  "cards": [
+    {
+      "id": "technology-final-2026-basic-001",
+      "type": "blank",
+      "front": "전기 흐름을 끊거나 상태를 바꾸며 전원을 켜고 끌 때 쓰는 입력 부품은 (____)이다.",
+      "answer": "스위치",
+      "hint": "가전제품을 켜고 끌 때 조작해요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 184쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-002",
+      "type": "blank",
+      "front": "빛의 밝기에 따라 저항이 달라지는 성질을 이용해 빛을 감지하는 입력 부품은 (____)이다.",
+      "answer": "황화 카드뮴 셀",
+      "hint": "교과서에서는 CdS로도 표시해요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 184쪽",
+      "acceptedAnswers": [
+        "CdS",
+        "CdS 셀"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-003",
+      "type": "blank",
+      "front": "회로에서 전류의 크기를 조절하는 부품은 (____)이다.",
+      "answer": "저항",
+      "hint": "LED에 지나치게 큰 전류가 흐르지 않게 할 때 써요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽",
+      "acceptedAnswers": [
+        "저항기"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-004",
+      "type": "blank",
+      "front": "두 금속판 사이에 전기를 축적했다가 방전하는 부품은 (____)이다.",
+      "answer": "콘덴서",
+      "hint": "전기를 잠시 저장하는 부품이에요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽",
+      "acceptedAnswers": [
+        "축전기"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-005",
+      "type": "blank",
+      "front": "전류를 한 방향으로만 흐르게 하는 반도체 부품은 (____)이다.",
+      "answer": "다이오드",
+      "hint": "한쪽 방향으로만 흐르게 한다는 점을 기억해요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-006",
+      "type": "blank",
+      "front": "전류를 차단하거나 연결하는 스위칭과 신호 증폭에 쓰는 반도체 부품은 (____)이다.",
+      "answer": "트랜지스터",
+      "hint": "소리 증폭기에 쓰이는 교과서 예시가 있어요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-007",
+      "type": "blank",
+      "front": "전류가 흐를 때 빛을 내는 출력 부품은 (____)이다.",
+      "answer": "LED",
+      "hint": "신호등이나 전광판에 사용해요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽",
+      "acceptedAnswers": [
+        "발광 다이오드"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-008",
+      "type": "blank",
+      "front": "전기를 이용해 회전 운동을 만드는 출력 부품은 (____)이다.",
+      "answer": "모터",
+      "hint": "선풍기의 날개를 돌리는 부품이에요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 185쪽",
+      "acceptedAnswers": [
+        "전동기"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-009",
+      "type": "blank",
+      "front": "LED를 회로에 연결할 때는 +극과 -극, 즉 (____)을 확인해야 한다.",
+      "answer": "극성",
+      "hint": "단자의 방향에 관한 말이에요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 186쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-010",
+      "type": "blank",
+      "front": "전선이나 부품이 회로도와 다르게 서로 연결되어 부품이 손상될 수 있는 것은 (____)이다.",
+      "answer": "합선",
+      "hint": "절연 테이프로 불필요한 접촉을 막아요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 186쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-011",
+      "type": "blank",
+      "front": "납땜 없이 부품을 꽂아 회로를 임시로 구성하고 시험하는 기판은 (____)이다.",
+      "answer": "브레드보드",
+      "hint": "전자 부품을 꽂는 구멍이 여러 개 있어요.",
+      "categoryId": "electronics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 186쪽",
+      "acceptedAnswers": [
+        "breadboard"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-012",
+      "type": "blank",
+      "front": "나사·핀·키처럼 둘 이상의 기계 부품을 연결하거나 고정하는 것은 (____) 기계요소이다.",
+      "answer": "결합용",
+      "hint": "부품을 결합하는 역할이에요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 188~189쪽",
+      "acceptedAnswers": [
+        "결합"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-013",
+      "type": "blank",
+      "front": "기어·마찰차처럼 동력이나 운동을 다른 부품에 전달하는 것은 (____) 기계요소이다.",
+      "answer": "전동용",
+      "hint": "운동을 다른 곳으로 전달하는 역할이에요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 188~189쪽",
+      "acceptedAnswers": [
+        "전동"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-014",
+      "type": "blank",
+      "front": "축과 베어링처럼 회전체의 중심을 고정하거나 회전 부품을 받쳐 주는 것은 (____) 기계요소이다.",
+      "answer": "축용",
+      "hint": "회전하는 부품을 지지해요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 188~189쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-015",
+      "type": "blank",
+      "front": "브레이크처럼 운동의 속도를 줄이거나 멈추는 것은 (____) 기계요소이다.",
+      "answer": "제동용",
+      "hint": "회전하는 바퀴를 멈출 때 사용해요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 188~189쪽",
+      "acceptedAnswers": [
+        "제동"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-016",
+      "type": "blank",
+      "front": "스프링처럼 충격이나 진동을 흡수·분산시키는 것은 (____) 기계요소이다.",
+      "answer": "완충용",
+      "hint": "충격을 줄이는 역할이에요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 188~189쪽",
+      "acceptedAnswers": [
+        "완충"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-017",
+      "type": "blank",
+      "front": "이가 축과 평행하게 나 있으며 가장 널리 쓰이는 기어는 (____)이다.",
+      "answer": "평 기어",
+      "hint": "이의 방향이 축과 나란해요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 190쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-018",
+      "type": "blank",
+      "front": "이가 경사지게 맞물려 진동과 소음이 적은 기어는 (____)이다.",
+      "answer": "헬리컬 기어",
+      "hint": "평 기어와 이의 각도를 비교해 보세요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 190쪽",
+      "acceptedAnswers": [
+        "헬리컬"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-019",
+      "type": "blank",
+      "front": "원뿔면에 이가 나 있으며 두 축이 서로 교차할 때 쓰는 기어는 (____)이다.",
+      "answer": "베벨 기어",
+      "hint": "두 축이 만난다는 점이 중요해요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 190쪽",
+      "acceptedAnswers": [
+        "베벨"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-020",
+      "type": "blank",
+      "front": "두 바퀴가 맞닿은 면의 마찰력으로 회전력을 전달하며 미끄러질 수 있는 장치는 (____) 전동이다.",
+      "answer": "마찰차",
+      "hint": "이가 맞물리는 기어 전동과 대비돼요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 191쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-021",
+      "type": "blank",
+      "front": "두 축 사이에 동력을 전달할 때 체인과 이가 맞물리는 부품은 (____)이다.",
+      "answer": "스프로킷",
+      "hint": "체인에 물리는 톱니가 있어요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 191쪽",
+      "acceptedAnswers": [
+        "스프로켓"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-022",
+      "type": "blank",
+      "front": "자동차 엔진에서 회전 운동을 흡기·배기 밸브의 상하 운동으로 바꾸는 전동 장치는 (____)이다.",
+      "answer": "캠",
+      "hint": "회전을 직선·왕복·요동 운동으로 바꿀 수 있어요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 192쪽",
+      "acceptedAnswers": [
+        "캠 전동",
+        "캠축"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-023",
+      "type": "blank",
+      "front": "자동차 엔진에서 피스톤의 상하 운동을 회전 운동으로 바꾸는 부품은 (____)이다.",
+      "answer": "크랭크축",
+      "hint": "캠과 운동 변환의 방향을 비교해 보세요.",
+      "categoryId": "mechanics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 192쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-024",
+      "type": "blank",
+      "front": "로봇에서 주변을 감지하고 제어 장치가 처리할 수 있는 정보로 전달하는 부품은 (____)이다.",
+      "answer": "센서",
+      "hint": "사람의 감각 기관에 해당해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 196쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-025",
+      "type": "blank",
+      "front": "센서의 정보를 해석하고 액추에이터에 명령하는 부분은 (____)이다.",
+      "answer": "제어 장치",
+      "hint": "프로그램을 저장하고 실행해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 196쪽",
+      "acceptedAnswers": [
+        "마이크로프로세서"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-026",
+      "type": "blank",
+      "front": "제어 신호에 따라 동력을 발생시켜 로봇 관절을 움직이게 하는 장치는 (____)이다.",
+      "answer": "액추에이터",
+      "hint": "전기 모터와 실린더가 교과서 예시에 나와요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 196쪽",
+      "acceptedAnswers": [
+        "구동 장치",
+        "액츄에이터"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-027",
+      "type": "blank",
+      "front": "로봇에서 관절과 관절 사이를 이어 주는 기계 장치는 (____)이다.",
+      "answer": "링크",
+      "hint": "관절과 관절을 이어 주는 부분이에요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 196쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-028",
+      "type": "blank",
+      "front": "로봇이 일을 할 때 작업 대상에 직접 작용하는 부분은 (____)이다.",
+      "answer": "엔드 이펙터",
+      "hint": "로봇 팔이 물체에 직접 닿는 부분이에요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 196쪽",
+      "acceptedAnswers": [
+        "엔드이펙터"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-029",
+      "type": "blank",
+      "front": "공장에서 용접·조립·물품 운반 작업을 자동화하는 로봇은 (____) 로봇이다.",
+      "answer": "산업용",
+      "hint": "가정과 의료 현장에서 쓰이는 로봇의 큰 분류와 구분해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 197쪽",
+      "acceptedAnswers": [
+        "산업용 로봇"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-030",
+      "type": "blank",
+      "front": "가사·교육·의료·탐사 등에서 사람의 일을 돕는 로봇은 (____) 로봇이다.",
+      "answer": "서비스용",
+      "hint": "개인용과 전문용으로 나눌 수 있어요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 197쪽",
+      "acceptedAnswers": [
+        "서비스용 로봇"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-031",
+      "type": "blank",
+      "front": "일반 세탁기처럼 미리 프로그래밍된 순서대로 동작하는 방식은 (____)이다.",
+      "answer": "시퀀스 제어",
+      "hint": "정해진 순서에 따라 작업해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 200~201쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-032",
+      "type": "blank",
+      "front": "에어컨처럼 센서로 현재 상태를 확인하고 그에 따라 동작을 조절하는 방식은 (____)이다.",
+      "answer": "피드백 제어",
+      "hint": "실제 상태를 다시 감지해서 조정해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 200~201쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-033",
+      "type": "blank",
+      "front": "로봇 문제 해결 프로젝트에서 여러 아이디어를 탐색한 다음에는 최적의 아이디어를 (____)한다.",
+      "answer": "선정",
+      "hint": "이 단계에서 각 아이디어의 장단점을 비교해요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 202쪽",
+      "acceptedAnswers": [
+        "선택"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-034",
+      "type": "blank",
+      "front": "청소 로봇을 만든 뒤 바르게 작동하는지 시험하고 개선점을 찾는 단계는 (____)이다.",
+      "answer": "평가",
+      "hint": "제작이 끝난 뒤에 하는 단계예요.",
+      "categoryId": "robotics",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 204~205쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-035",
+      "type": "blank",
+      "front": "생명체의 특성과 기능을 이용해 사람에게 유용한 물질을 만들거나 기능과 형태를 바꾸는 기술은 (____)이다.",
+      "answer": "생명 기술",
+      "hint": "발효 식품과 의약품에 응용되는 기술이에요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 213쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-036",
+      "type": "blank",
+      "front": "현미경으로 코르크를 관찰하여 (____)를 발견한 사람은 훅이다.",
+      "answer": "세포",
+      "hint": "생명 기술 발달 과정에서 현미경과 관련된 발견이에요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 214쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-037",
+      "type": "blank",
+      "front": "제너가 천연두를 예방하기 위해 개발한 것은 (____)이다.",
+      "answer": "백신",
+      "hint": "감염병을 예방하려고 접종해요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 214쪽",
+      "acceptedAnswers": [
+        "천연두 백신"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-038",
+      "type": "blank",
+      "front": "멘델이 완두콩을 관찰해 발견한 것은 (____)이다.",
+      "answer": "유전 법칙",
+      "hint": "완두콩이 색깔이나 모양과 같은 형질을 물려받는 규칙이에요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 214쪽",
+      "acceptedAnswers": [
+        "유전의 법칙",
+        "멘델의 유전 법칙"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-039",
+      "type": "blank",
+      "front": "플레밍이 발견한 항생 물질의 이름은 (____)이다.",
+      "answer": "페니실린",
+      "hint": "교과서는 푸른곰팡이와 연결해 설명해요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 214쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-040",
+      "type": "blank",
+      "front": "생명 기술 발달 과정에서 밝혀진 DNA의 구조는 (____) 구조이다.",
+      "answer": "이중 나선",
+      "hint": "두 줄이 나선 형태로 감긴 구조예요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 215쪽",
+      "acceptedAnswers": [
+        "이중 나선 구조",
+        "이중나선형"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-041",
+      "type": "blank",
+      "front": "김치와 된장 같은 식품에는 미생물의 (____) 작용이 이용된다.",
+      "answer": "발효",
+      "hint": "빵과 치즈에도 활용되는 식품 기술이에요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 220쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-042",
+      "type": "blank",
+      "front": "사탕수수나 가축의 배설물 등을 이용해서 얻을 수 있는 에너지는 (____)이다.",
+      "answer": "바이오 에너지",
+      "hint": "교과서에는 바이오에탄올·바이오디젤·바이오메탄이 예로 나와요.",
+      "categoryId": "life-technology",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 221쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-043",
+      "type": "blank",
+      "front": "공학의 원리나 기술을 의학과 인체에 적용하는 학문은 (____)이다.",
+      "answer": "의공학",
+      "hint": "의학과 공학을 연결한 이름이에요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 216쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-044",
+      "type": "blank",
+      "front": "인간의 손상된 장기를 대체하기 위해 생명 기술이나 의공학을 활용해 만든 장기를 (____)라고 한다.",
+      "answer": "바이오 장기",
+      "hint": "이종 장기와 세포 기반·전자 기기 인공 장기를 포함하는 분류예요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 216쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-045",
+      "type": "blank",
+      "front": "사람의 조직이나 장기를 대체하기 위해 개발된 동물의 조직 또는 장기는 (____)이다.",
+      "answer": "이종 장기",
+      "hint": "‘이종’은 다른 종류를 뜻해요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 216쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-046",
+      "type": "blank",
+      "front": "DNA나 단백질 등을 결합해 유전자 결함이나 단백질 분포를 분석하는 초소형 칩은 (____)이다.",
+      "answer": "바이오칩",
+      "hint": "의료 기기 중 생체 정보를 분석하는 칩이에요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 217쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-047",
+      "type": "blank",
+      "front": "여러 화학 물질을 배합하고 화학 공정을 거쳐 만드는 약은 (____)이다.",
+      "answer": "합성 의약품",
+      "hint": "바이오 의약품과 원료가 달라요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 218쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-048",
+      "type": "blank",
+      "front": "생명체의 단백질·유전자·세포 등을 원료나 재료로 하는 약은 (____)이다.",
+      "answer": "바이오 의약품",
+      "hint": "교과서에서는 백신과 항체 치료제 등을 예로 들어요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 219쪽"
+    },
+    {
+      "id": "technology-final-2026-basic-049",
+      "type": "blank",
+      "front": "신약 개발에서 사람을 대상으로 실시하는 시험은 (____) 시험이다.",
+      "answer": "임상",
+      "hint": "동물을 대상으로 한 시험 다음, 허가 검토·승인보다 앞에 하는 시험이에요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 218쪽",
+      "acceptedAnswers": [
+        "임상 시험"
+      ]
+    },
+    {
+      "id": "technology-final-2026-basic-050",
+      "type": "blank",
+      "front": "몸의 방어 물질인 항체를 이용해 만든 바이오 의약품은 (____)이다.",
+      "answer": "항체 치료제",
+      "hint": "재료로 쓰인 방어 물질 이름이 답에 들어 있어요.",
+      "categoryId": "medical",
+      "sourceRef": "technology-final-textbook",
+      "sourceLocation": "교과서 219쪽"
+    }
+  ]
+}
